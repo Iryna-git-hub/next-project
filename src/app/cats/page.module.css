@@ -1,5 +1,13 @@
+.h1 {
+    padding-bottom: 2rem;
+}
 
+.imgContainer {
+    display: flex;
+    gap: 1rem;
+}
 
-.border {
-    border: 5px solid #000;
+.imgContainer img {
+    border-radius: 10px;
+    border: 3px solid #ccc;
 }

@@ -1,0 +1,15 @@
+.navbar {
+    font-weight: 700;
+    display: flex;
+    padding: 2rem;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.navbar a {
+    color: gray;
+}
+
+.navbar a:hover {
+    color: black;
+}

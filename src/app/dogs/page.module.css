@@ -1,0 +1,12 @@
+.h1 {
+    padding-bottom: 2rem;
+}
+
+.imgContainer {
+    display: flex;
+    gap: 1rem;
+}
+
+.imgContainer img {
+    border: 3px solid #4daf6e;
+}

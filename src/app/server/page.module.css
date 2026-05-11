@@ -1,0 +1,20 @@
+.flex {
+    display: flex;
+    gap: 2rem;
+}
+
+.main {
+    padding: 3rem;
+}
+
+.h1 {
+    padding-bottom: 2rem;
+}
+
+.img {
+    width: 30%;
+}
+
+.text {
+    width: 30%;
+}
